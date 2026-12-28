@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carrosseriedeslacs.fr/sitemap.xml
