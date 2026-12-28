@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aquakine-pessac.fr/sitemap.xml
