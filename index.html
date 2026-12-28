@@ -30,6 +30,7 @@
     "@type": "ProfessionalService",
     "name": "Studio Web Gironde — Matthias",
     "url": "https://matthiasmaj.github.io/WEB/",
+    "email": "matthiasmajid@gmail.com",
     "description": "Création de sites vitrines modernes, multi-pages, SEO local et tunnels de demande de devis pour artisans, commerçants et PME en Gironde.",
     "areaServed": [
       {"@type": "City", "name": "Bordeaux"},
@@ -353,21 +354,41 @@
     /* Dark Editorial Contact Finale */
     .finale {
       background: var(--ink); color: #fff; border-radius: 30px;
-      padding: clamp(2.5rem, 6vw, 4.8rem); text-align: center;
+      padding: clamp(2.2rem, 5vw, 4rem); text-align: left;
+      display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 2.5rem; align-items: start;
     }
-    .finale h2 { color: #fff; max-width: 16ch; margin: 0 auto 1rem; }
+    .finale h2 { color: #fff; max-width: 14ch; margin: 0 0 1rem; }
     .finale h2 em { color: #93B4FF; }
-    .finale p { color: rgba(255,255,255,0.72); max-width: 52ch; margin: 0 auto 1.6rem; }
+    .finale p { color: rgba(255,255,255,0.74); max-width: 44ch; margin: 0 0 1.4rem; }
     .email-link {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      font-family: var(--font-display); font-size: clamp(1.1rem, 2.8vw, 1.85rem); font-weight: 700;
-      padding: 0.95rem 1.9rem; border-radius: 999px;
-      background: #fff; color: var(--ink); margin-bottom: 1.6rem;
-      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+      display: inline-flex; align-items: center; gap: 0.55rem;
+      font-family: var(--font-display); font-size: clamp(0.98rem, 2vw, 1.25rem); font-weight: 700;
+      padding: 0.72rem 1.35rem; border-radius: 999px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); color: #fff;
+      margin-bottom: 1.2rem; transition: background 0.2s ease, border-color 0.2s ease;
     }
-    .email-link:hover { transform: translateY(-2px); background: var(--signal); color: #fff; }
-    .zones { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; margin-top: 1.6rem; }
+    .email-link:hover { background: var(--signal); border-color: var(--signal); }
+    .agency-form {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 20px; padding: 1.7rem; display: grid; gap: 0.9rem;
+    }
+    .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
+    .f-field label { display: block; font-size: 0.78rem; font-weight: 600; color: rgba(255,255,255,0.78); margin-bottom: 0.35rem; }
+    .f-field input, .f-field select, .f-field textarea {
+      width: 100%; padding: 0.78rem 0.9rem; border-radius: 11px;
+      border: 1px solid rgba(255,255,255,0.18); background: rgba(17,17,16,0.65);
+      color: #fff; font-family: inherit; font-size: 0.92rem;
+    }
+    .f-field input:focus, .f-field select:focus, .f-field textarea:focus {
+      outline: none; border-color: #93B4FF;
+    }
+    .f-field select option { background: #111110; color: #fff; }
+    .f-status { font-size: 0.88rem; padding: 0.75rem 0.95rem; border-radius: 10px; display: none; }
+    .f-status.ok { display: block; background: rgba(22,163,74,0.18); border: 1px solid rgba(22,163,74,0.45); color: #BBF7D0; }
+    .f-status.err { display: block; background: rgba(239,68,68,0.18); border: 1px solid rgba(239,68,68,0.45); color: #FECACA; }
+    .zones { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: flex-start; margin-top: 1.2rem; }
     .zones span { font-size: 0.76rem; padding: 0.3rem 0.75rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.18); color: rgba(255,255,255,0.72); }
+    @media (max-width: 960px) { .finale, .f-row { grid-template-columns: 1fr; } }
 
     .footer { padding: 2.2rem 0 2.8rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; font-size: 0.82rem; color: var(--ink-3); }
 
@@ -699,19 +720,58 @@
     <section class="section reveal" id="contact" style="padding-bottom:2rem;">
       <div class="container">
         <div class="finale">
-          <p class="kicker" style="color:#93B4FF;">Contact direct</p>
-          <h2>Prêt à lancer votre <em>nouveau site</em> ?</h2>
-          <p>Écrivez-moi simplement le nom de votre entreprise et votre ville — je vous réponds rapidement avec une proposition concrète.</p>
           <div>
-            <a href="mailto:VOTRE_EMAIL@DOMAINE.FR?subject=Demande%20de%20site%20vitrine" class="email-link">✉ VOTRE_EMAIL@DOMAINE.FR</a>
+            <p class="kicker" style="color:#93B4FF;">Contact direct</p>
+            <h2>Prêt à lancer votre <em>nouveau site</em> ?</h2>
+            <p>Décrivez votre entreprise et votre ville — je vous réponds rapidement avec une proposition concrète (ou une maquette gratuite).</p>
+            <a href="mailto:matthiasmajid@gmail.com?subject=Demande%20de%20site%20vitrine" class="email-link">✉ matthiasmajid@gmail.com</a>
+            <div class="zones">
+              <span>Bordeaux</span><span>Mérignac</span><span>Pessac</span><span>Talence</span>
+              <span>Bègles</span><span>Cadaujac</span><span>Saint-Médard-en-Jalles</span><span>Langon</span><span>Gironde (33)</span>
+            </div>
           </div>
-          <div>
-            <a href="mailto:VOTRE_EMAIL@DOMAINE.FR?subject=Maquette%20gratuite%20site%20vitrine" class="btn" style="background:var(--signal);color:#fff;">Envoyer un email →</a>
-          </div>
-          <div class="zones">
-            <span>Bordeaux</span><span>Mérignac</span><span>Pessac</span><span>Talence</span>
-            <span>Bègles</span><span>Cadaujac</span><span>Saint-Médard-en-Jalles</span><span>Langon</span><span>Gironde (33)</span>
-          </div>
+
+          <form class="agency-form" id="contactForm" action="https://formsubmit.co/matthiasmajid@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nouvelle demande — Studio Web Gironde">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="f-row">
+              <div class="f-field">
+                <label for="cName">Nom / Entreprise *</label>
+                <input type="text" id="cName" name="Nom_Entreprise" required placeholder="Ex : Boulangerie Dupont">
+              </div>
+              <div class="f-field">
+                <label for="cEmail">Votre email *</label>
+                <input type="email" id="cEmail" name="email" required placeholder="vous@entreprise.fr">
+              </div>
+            </div>
+
+            <div class="f-row">
+              <div class="f-field">
+                <label for="cPhone">Téléphone</label>
+                <input type="tel" id="cPhone" name="Telephone" placeholder="06 12 34 56 78">
+              </div>
+              <div class="f-field">
+                <label for="cOffer">Formule souhaitée</label>
+                <select id="cOffer" name="Formule">
+                  <option value="Maquette gratuite">Maquette gratuite avant décision</option>
+                  <option value="350 € — Site Vitrine Clé en Main (+100 €/an)">350 € — Site Vitrine Clé en Main</option>
+                  <option value="590 € — Site Multi-Pages Pro (+100 €/an)">590 € — Site Multi-Pages Pro</option>
+                  <option value="Autre demande">Autre demande / renseignement</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="f-field">
+              <label for="cMsg">Votre projet *</label>
+              <textarea id="cMsg" name="Message" rows="3" required placeholder="Votre activité, votre ville et ce que vous souhaitez…"></textarea>
+            </div>
+
+            <button type="submit" class="btn" id="cSubmit" style="background:var(--signal);color:#fff;width:100%;">Envoyer ma demande →</button>
+            <div class="f-status" id="cStatus" role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
@@ -786,6 +846,38 @@
       });
     }, { threshold: 0.12 });
     document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Envoi réel du formulaire vers matthiasmajid@gmail.com (FormSubmit AJAX)
+    const contactForm = document.getElementById("contactForm");
+    const cStatus = document.getElementById("cStatus");
+    const cSubmit = document.getElementById("cSubmit");
+    if (contactForm) {
+      contactForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        cSubmit.disabled = true;
+        cSubmit.textContent = "Envoi en cours…";
+        cStatus.className = "f-status";
+        cStatus.textContent = "";
+
+        try {
+          const res = await fetch("https://formsubmit.co/ajax/matthiasmajid@gmail.com", {
+            method: "POST",
+            headers: { Accept: "application/json" },
+            body: new FormData(contactForm),
+          });
+          if (!res.ok) throw new Error("Erreur réseau");
+          contactForm.reset();
+          cStatus.className = "f-status ok";
+          cStatus.textContent = "Merci ! Votre message a bien été envoyé. Je vous réponds rapidement.";
+        } catch {
+          cStatus.className = "f-status err";
+          cStatus.textContent = "L’envoi automatique a échoué. Vous pouvez m’écrire directement à matthiasmajid@gmail.com.";
+        } finally {
+          cSubmit.disabled = false;
+          cSubmit.textContent = "Envoyer ma demande →";
+        }
+      });
+    }
   </script>
 </body>
 </html>
