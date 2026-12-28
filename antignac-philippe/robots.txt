@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://antignac-menuiserie.fr/sitemap.xml
